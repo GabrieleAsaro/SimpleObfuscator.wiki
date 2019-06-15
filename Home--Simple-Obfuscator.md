@@ -6,5 +6,4 @@ Current methods are:
 
 With Renamer, you can learn how to get methods, classes, variables, etc...
 
-
 With AddRandomOutlinedMethods you can learn how to put inside classes your methods.
